@@ -23,7 +23,6 @@
   "databases": "Bases de datos y búsqueda",
   "cloud_infrastructure": "Cloud",
   "others": "Herramientas",
-  "cocacola_b2b_desc": "Desarrollo backend de Mi Coca-Cola, la plataforma B2B regional de la compañía que opera en Argentina, Brasil, Chile y Paraguay, concentra cerca del 84% de sus ventas y es usada por cientos de miles de clientes. Impulso la estrategia digital incorporando IA y evolucionando el catálogo hacia una experiencia más personalizada y ágil, sobre una infraestructura escalable.",
   "cocacola_desc": "Consultoría en optimización de servicios cloud en AWS y evolución de un producto clave del ciclo logístico. Optimicé el envío de ~20K correos diarios reduciendo su latencia, migré de RDS a DynamoDB y adapté a AWS el algoritmo de rutas y frecuencias de clientes, además de desarrollar features en React para el portal vendedor.",
   "walmart_desc": "Consultoría en la migración a Azure de microservicios de Venta en Verde, Catálogo y Recaudación Marketplace, con pruebas automatizadas, mejoras de seguridad y observabilidad en servicios críticos como Portal VeV y Catálogo Maestro. En Marketplace automaticé reportes diarios de ventas e implementé observabilidad y buenas prácticas para Kafka, sobre microservicios en contenedores con pipelines de despliegue.",
   "dataria_desc": "Desarrollé en remoto una plataforma React para visualizar datos geográficos e hidrológicos desde sensores IoT, con una API en Node.js/Express.",

@@ -107,14 +107,14 @@ const About = () => {
                                                             <p className={styles.position}>{role.position}</p>
                                                             <span className={styles.rolePeriod}>{period(role.start, role.end)}</span>
                                                         </div>
-                                                        <p className={styles.description}>{t(role.jobDescription)}</p>
+                                                        {role.jobDescription && <p className={styles.description}>{t(role.jobDescription)}</p>}
                                                     </li>
                                                 ))}
                                             </ol>
                                         ) : (
                                             <>
                                                 <p className={styles.position}>{latest.position}</p>
-                                                <p className={styles.description}>{t(latest.jobDescription)}</p>
+                                                {latest.jobDescription && <p className={styles.description}>{t(latest.jobDescription)}</p>}
                                             </>
                                         )}
                                     </div>

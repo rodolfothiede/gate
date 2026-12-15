@@ -1,6 +1,7 @@
 export type Role = {
     position: string,
-    jobDescription: string,
+    /** Clave de traducción; sin valor = solo se muestra el cargo */
+    jobDescription?: string,
     /** Inicio en formato YYYY-MM */
     start: string,
     /** Fin en formato YYYY-MM; sin valor = cargo actual */
@@ -24,7 +25,6 @@ export const Experiences: Experience[] = [
         roles: [
             {
                 position: 'IT Sr. Solution Developer',
-                jobDescription: 'cocacola_b2b_desc',
                 start: '2024-11'
             },
             {
