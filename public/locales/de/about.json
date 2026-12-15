@@ -1,0 +1,33 @@
+{
+  "header": {
+    "title": "Rodolfo Thiede B: über mich",
+    "description": "Rodolfo Thiede B: Softwareentwickler aus Santiago, Chile."
+  },
+  "eyebrow": "Über mich",
+  "greeting": "Hallo, ich heiße",
+  "bio_one": "Ich bin Softwareentwickler aus Santiago, Chile, mit über {{years}} Jahren Erfahrung in der Entwicklung digitaler Produkte für kleine und große Unternehmen. Mein Schwerpunkt liegt auf Back-End und Cloud-Architektur – Microservices, AWS, Elasticsearch und Redis – und derzeit erkunde ich, wie sich KI in reale Lösungen einbringen lässt.",
+  "bio_two": "Mir ist wichtig, jedem Projekt, an dem ich mitarbeite, Qualität zu verleihen und in einer Branche, die sich ständig verändert, immer weiter dazuzulernen.",
+  "personal": "Abseits der Tastatur: Schwimmen, Kochen, Fotografie, Science-Fiction und Reisen, um neue Kulturen zu entdecken.",
+  "fact_location": "Santiago, Chile",
+  "fact_years": "{{years}}+ Jahre Erfahrung",
+  "fact_english": "Englisch C2",
+  "skills": "Stack",
+  "focus": "Aktueller Fokus",
+  "ai": "KI / LLMs",
+  "microservices": "Microservices",
+  "professional_experience": "Berufserfahrung",
+  "present": "Heute",
+  "programming_languages": "Sprachen",
+  "operative_systems": "Betriebssysteme",
+  "web_technologies": "Bibliotheken / Frameworks",
+  "databases": "Datenbanken und Suche",
+  "cloud_infrastructure": "Cloud",
+  "others": "Tools",
+  "cocacola_b2b_desc": "Ich treibe die Digitalstrategie voran, indem ich KI im Back-End integriere und das regionale B2B-Portal zu einem persönlicheren und agileren Erlebnis auf einer skalierbaren Infrastruktur weiterentwickle.",
+  "cocacola_desc": "Beratung mit Fokus auf die Optimierung von AWS-Cloud-Services und die Weiterentwicklung eines zentralen Produkts im Logistikzyklus. Ich habe den Versand von rund 20.000 E-Mails pro Tag mit geringerer Latenz optimiert, von RDS zu DynamoDB migriert und den Algorithmus für Kundenrouten und -frequenzen an AWS angepasst; dazu kamen React-Features für das Verkäuferportal.",
+  "walmart_desc": "Beratung bei der Migration der Microservices für Venta en Verde, Katalog und Marketplace-Inkasso nach Azure, mit automatisierten Tests, Sicherheitsverbesserungen und Observability für kritische Services wie Portal VeV und den Master-Katalog. Im Marketplace habe ich tägliche Verkaufsberichte automatisiert und Observability sowie Best Practices für Kafka eingeführt – auf containerisierten Microservices mit Deployment-Pipelines.",
+  "dataria_desc": "Remote entwickelte React-Plattform zur Visualisierung geografischer und hydrologischer Daten von IoT-Sensoren, mit einer API in Node.js/Express.",
+  "forcast_desc": "Entwicklung einer Angular-Plattform zur Visualisierung der von Solarmodulen erzeugten Energie sowie einer Node.js-API mit Sequelize.",
+  "beltes_desc": "Entwicklung der Webplattform und des Immobilienportals für die Region Coquimbo.",
+  "habtium_desc": "Mitarbeit an Design und Entwicklung der 10. Version der Website sowie an internen Verwaltungstools."
+}

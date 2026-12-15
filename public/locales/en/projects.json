@@ -7,13 +7,15 @@
   "title": "Experiments and open source",
   "intro": "Personal projects where I try out new tools, patterns and ideas. All the code is available on GitHub.",
   "view_code": "View code",
+  "type_serverless": "Serverless service",
   "type_api": "API",
   "type_web": "Web app",
   "type_extension": "Browser extension",
+  "notifications_desc": "Notification service for email and signed webhooks, with retries, a dead-letter queue and idempotency. Infrastructure in AWS CDK.",
   "shop_desc": "REST API for an e-commerce, with a full product CRUD.",
   "car_desc": "Back-end that models a car dealership and its entities, built to practise NestJS.",
   "blog_desc": "REST API to manage and centralise articles stored in a database.",
   "pokedex_desc": "Web app that consumes a public API with the information of every Pokémon.",
   "calculator_desc": "Calculator for basic operations, written in plain JavaScript with no libraries.",
-  "cookie_desc": "Extension for modern browsers that lets you import cookies."
+  "cookie_desc": "Manifest V3 extension for Chrome and Firefox that imports cookies from cookies.txt or JSON, with HttpOnly, SameSite and CHIPS support."
 }

@@ -25,6 +25,7 @@ export const Experiences: Experience[] = [
         roles: [
             {
                 position: 'IT Sr. Solution Developer',
+                jobDescription: 'cocacola_b2b_desc',
                 start: '2024-11'
             },
             {

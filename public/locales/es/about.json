@@ -23,6 +23,7 @@
   "databases": "Bases de datos y búsqueda",
   "cloud_infrastructure": "Cloud",
   "others": "Herramientas",
+  "cocacola_b2b_desc": "Impulso la estrategia digital incorporando IA desde el back-end y evolucionando el portal B2B regional hacia una experiencia más personalizada y ágil, sobre una infraestructura escalable.",
   "cocacola_desc": "Consultoría en optimización de servicios cloud en AWS y evolución de un producto clave del ciclo logístico. Optimicé el envío de ~20K correos diarios reduciendo su latencia, migré de RDS a DynamoDB y adapté a AWS el algoritmo de rutas y frecuencias de clientes, además de desarrollar features en React para el portal vendedor.",
   "walmart_desc": "Consultoría en la migración a Azure de microservicios de Venta en Verde, Catálogo y Recaudación Marketplace, con pruebas automatizadas, mejoras de seguridad y observabilidad en servicios críticos como Portal VeV y Catálogo Maestro. En Marketplace automaticé reportes diarios de ventas e implementé observabilidad y buenas prácticas para Kafka, sobre microservicios en contenedores con pipelines de despliegue.",
   "dataria_desc": "Desarrollé en remoto una plataforma React para visualizar datos geográficos e hidrológicos desde sensores IoT, con una API en Node.js/Express.",
