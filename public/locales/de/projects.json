@@ -1,0 +1,21 @@
+{
+  "header": {
+    "title": "Rodolfo Thiede B: Projekte",
+    "description": "Rodolfo Thiede B: Nebenprojekte und Experimente."
+  },
+  "eyebrow": "Projekte",
+  "title": "Experimente und Open Source",
+  "intro": "Eigene Projekte, in denen ich neue Tools, Muster und Ideen ausprobiere. Der gesamte Code ist auf GitHub verfügbar.",
+  "view_code": "Code ansehen",
+  "type_serverless": "Serverless-Service",
+  "type_api": "API",
+  "type_web": "Web-App",
+  "type_extension": "Browser-Erweiterung",
+  "notifications_desc": "Benachrichtigungsdienst für E-Mails und signierte Webhooks, mit Wiederholungen, Dead-Letter-Queue und Idempotenz. Infrastruktur mit AWS CDK.",
+  "shop_desc": "REST-API für einen Onlineshop mit vollständigem Produkt-CRUD.",
+  "car_desc": "Back-End, das ein Autohaus und seine Entitäten modelliert, entwickelt zum Üben von NestJS.",
+  "blog_desc": "REST-API zur Verwaltung und Zentralisierung von Artikeln in einer Datenbank.",
+  "pokedex_desc": "Web-App, die eine öffentliche API mit Informationen zu allen Pokémon nutzt.",
+  "calculator_desc": "Taschenrechner für Grundrechenarten, in reinem JavaScript ohne Bibliotheken.",
+  "cookie_desc": "Manifest-V3-Erweiterung für Chrome und Firefox, die Cookies aus cookies.txt oder JSON importiert, mit Unterstützung für HttpOnly, SameSite und CHIPS."
+}

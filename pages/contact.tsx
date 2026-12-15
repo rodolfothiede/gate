@@ -11,15 +11,18 @@ const CONTACT_MAIL = 'rodolfo@thie.dev'
 
 const channels = [
     { name: 'LinkedIn', handle: '/in/rodolfo-thiede', icon: 'fa-linkedin-in', url: 'https://www.linkedin.com/in/rodolfo-thiede/' },
-    { name: 'GitHub', handle: '@evilairmax', icon: 'fa-github', url: 'https://github.com/evilairmax' },
+    { name: 'GitHub', handle: '@rodolfothiede', icon: 'fa-github', url: 'https://github.com/rodolfothiede' },
     { name: 'GitLab', handle: '@7-7-7-7-7-7', icon: 'fa-gitlab', url: 'https://gitlab.com/7-7-7-7-7-7' }
 ]
+
+// Formato de hora de cada idioma del sitio
+const TIME_LOCALES: Record<string, string> = { es: 'es-CL', en: 'en-US', de: 'de-DE' }
 
 /** Hora actual en Santiago; se calcula solo en el cliente para no desalinear la hidratación. */
 const useSantiagoTime = (locale: string) => {
     const [time, setTime] = useState<string>()
     useEffect(() => {
-        const format = new Intl.DateTimeFormat(locale === 'es' ? 'es-CL' : 'en-US', {
+        const format = new Intl.DateTimeFormat(TIME_LOCALES[locale] ?? 'en-US', {
             hour: '2-digit',
             minute: '2-digit',
             timeZone: 'America/Santiago'

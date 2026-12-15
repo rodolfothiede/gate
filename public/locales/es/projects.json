@@ -7,13 +7,15 @@
   "title": "Experimentos y código abierto",
   "intro": "Proyectos propios donde pruebo nuevas herramientas, patrones e ideas. Todo el código está disponible en GitHub.",
   "view_code": "Ver código",
+  "type_serverless": "Servicio serverless",
   "type_api": "API",
   "type_web": "Aplicación web",
   "type_extension": "Extensión de navegador",
+  "notifications_desc": "Servicio de notificaciones por correo y webhooks firmados, con reintentos, cola de fallidos e idempotencia. Infraestructura en AWS CDK.",
   "shop_desc": "API REST para un e-commerce, con un CRUD completo de productos.",
   "car_desc": "Back-end que modela una automotora y sus entidades, hecho para practicar NestJS.",
   "blog_desc": "API REST para administrar y centralizar artículos almacenados en una base de datos.",
   "pokedex_desc": "Aplicación web que consume una API pública con la información de todos los Pokémon.",
   "calculator_desc": "Calculadora de operaciones básicas, escrita en JavaScript puro sin librerías.",
-  "cookie_desc": "Extensión para navegadores modernos que permite importar cookies."
+  "cookie_desc": "Extensión Manifest V3 para Chrome y Firefox que importa cookies desde cookies.txt o JSON, con soporte para HttpOnly, SameSite y CHIPS."
 }

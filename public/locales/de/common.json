@@ -1,0 +1,16 @@
+{
+  "common": {
+    "header": {
+      "home": "Rodolfo Thiede: Start",
+      "description": "Rodolfo Thiede B: Full-Stack-Entwickler aus Santiago, Chile."
+    }
+  },
+  "home": {
+    "meet_your": "Dein nächster",
+    "roles": [
+      "Entwickler",
+      "Backend-Engineer",
+      "Problemlöser"
+    ]
+  }
+}
